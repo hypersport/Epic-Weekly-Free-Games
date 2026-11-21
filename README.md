@@ -12,6 +12,15 @@
     ![Mark of the Deep](https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-w1ygr.png)
 
 
+  - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
+
+    原价: CN¥53.00
+
+    购买链接: [https://store.epicgames.com/p/terrascape-2b12b1](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
+
+    ![TerraScape](https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png)
+
+
 - ## 下周限免
 
 
@@ -67,13 +76,4 @@
     购买链接: [https://store.epicgames.com/p/monument-valley-1d99d3](https://store.epicgames.com/p/monument-valley-1d99d3 "Monument Valley")
 
     ![Monument Valley](https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg)
-
-
-  - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
-
-    原价: CN¥53.00
-
-    购买链接: [https://store.epicgames.com/p/terrascape-2b12b1](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
-
-    ![TerraScape](https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png)
 
