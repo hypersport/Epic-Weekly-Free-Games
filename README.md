@@ -21,24 +21,6 @@
     ![Bread and Fred](https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg)
 
 
-  - ### [Eternal Threads](https://store.epicgames.com/p/eternal-threads-197169 "Eternal Threads")
-
-    原价: CN¥62.00
-
-    购买链接: [https://store.epicgames.com/p/eternal-threads-197169](https://store.epicgames.com/p/eternal-threads-197169 "Eternal Threads")
-
-    ![Eternal Threads](https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg)
-
-
-  - ### [Luftrausers](https://store.epicgames.com/p/luftrausers-51e5e9 "Luftrausers")
-
-    原价: CN¥31.00
-
-    购买链接: [https://store.epicgames.com/p/luftrausers-51e5e9](https://store.epicgames.com/p/luftrausers-51e5e9 "Luftrausers")
-
-    ![Luftrausers](https://cdn1.epicgames.com/spt-assets/85ddeeec9d4243b3a2d78aab87bfae7f/luftrausers-1mxb1.png)
-
-
   - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
 
     原价: CN¥53.00
