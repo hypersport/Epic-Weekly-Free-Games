@@ -3,22 +3,13 @@
 - ## 本周限免
 
 
-  - ### [Firestone – Idle Clicker Online RPG](https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b "Firestone – Idle Clicker Online RPG")
+  - ### [Strange Antiquities](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
 
-    原价: 0
+    原价: CN¥56.00
 
-    购买链接: [https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b](https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b "Firestone – Idle Clicker Online RPG")
+    购买链接: [https://store.epicgames.com/p/strange-antiquities-e37660](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
 
-    ![Firestone – Idle Clicker Online RPG](https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg)
-
-
-  - ### [Bread and Fred](https://store.epicgames.com/p/bread-and-fred-1db362 "Bread and Fred")
-
-    原价: CN¥47.00
-
-    购买链接: [https://store.epicgames.com/p/bread-and-fred-1db362](https://store.epicgames.com/p/bread-and-fred-1db362 "Bread and Fred")
-
-    ![Bread and Fred](https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg)
+    ![Strange Antiquities](https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png)
 
 
   - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
@@ -31,15 +22,6 @@
 
 
 - ## 下周限免
-
-
-  - ### [Bread and Fred](https://store.epicgames.com/p/bread-and-fred-1db362 "Bread and Fred")
-
-    原价: CN¥47.00
-
-    购买链接: [https://store.epicgames.com/p/bread-and-fred-1db362](https://store.epicgames.com/p/bread-and-fred-1db362 "Bread and Fred")
-
-    ![Bread and Fred](https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg)
 
 
   - ### [Eternal Threads](https://store.epicgames.com/p/eternal-threads-197169 "Eternal Threads")
@@ -76,13 +58,4 @@
     购买链接: [https://store.epicgames.com/p/monument-valley-1d99d3](https://store.epicgames.com/p/monument-valley-1d99d3 "Monument Valley")
 
     ![Monument Valley](https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg)
-
-
-  - ### [Strange Antiquities](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
-
-    原价: CN¥56.00
-
-    购买链接: [https://store.epicgames.com/p/strange-antiquities-e37660](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
-
-    ![Strange Antiquities](https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png)
 
