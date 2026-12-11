@@ -3,27 +3,6 @@
 - ## 本周限免
 
 
-  - ### [Strange Antiquities](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
-
-    原价: CN¥56.00
-
-    购买链接: [https://store.epicgames.com/p/strange-antiquities-e37660](https://store.epicgames.com/p/strange-antiquities-e37660 "Strange Antiquities")
-
-    ![Strange Antiquities](https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png)
-
-
-  - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
-
-    原价: CN¥53.00
-
-    购买链接: [https://store.epicgames.com/p/terrascape-2b12b1](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
-
-    ![TerraScape](https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png)
-
-
-- ## 下周限免
-
-
   - ### [Eternal Threads](https://store.epicgames.com/p/eternal-threads-197169 "Eternal Threads")
 
     原价: CN¥62.00
@@ -58,4 +37,25 @@
     购买链接: [https://store.epicgames.com/p/monument-valley-1d99d3](https://store.epicgames.com/p/monument-valley-1d99d3 "Monument Valley")
 
     ![Monument Valley](https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg)
+
+
+  - ### [TerraScape](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
+
+    原价: CN¥53.00
+
+    购买链接: [https://store.epicgames.com/p/terrascape-2b12b1](https://store.epicgames.com/p/terrascape-2b12b1 "TerraScape")
+
+    ![TerraScape](https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png)
+
+
+- ## 下周限免
+
+
+  - ### [Mystery Game 2 - Holiday Sale 2026](https://store.epicgames.com "Mystery Game 2 - Holiday Sale 2026")
+
+    原价: 0
+
+    购买链接: [https://store.epicgames.com](https://store.epicgames.com "Mystery Game 2 - Holiday Sale 2026")
+
+    ![Mystery Game 2 - Holiday Sale 2026](https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5)
 
